@@ -69,3 +69,14 @@ podman volume prune -f
 ```batch
 podman-compose up -d --build
 ```
+
+# Changelog
+
+## [1.1.0] - 2026-04-15
+
+
+### Changed
+- Actualizada la versión de la aplicación a `1.1.0` en el objeto `FastAPI`.
+- Se actualiza la version en el docker-compose.yml 
+- Se orquesta con podman 
+
